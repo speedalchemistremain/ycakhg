@@ -1,0 +1,7 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+__pycache__/
+*.pyc
+.DS_Store
+# personal workspace data never belongs in the repo
+strategies/*.json
+!examples/**
